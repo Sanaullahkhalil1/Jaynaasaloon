@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Background deep luxury black gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#18181d" />
+      <stop offset="75%" stop-color="#0b0b0e" />
+      <stop offset="100%" stop-color="#040405" />
+    </radialGradient>
+    
+    <!-- Shimmering Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faecd0" />
+      <stop offset="25%" stop-color="#e8c477" />
+      <stop offset="55%" stop-color="#c59837" />
+      <stop offset="85%" stop-color="#f3d793" />
+      <stop offset="100%" stop-color="#9a7122" />
+    </linearGradient>
+
+    <!-- Ring Gold Gradient -->
+    <linearGradient id="ringGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c59837" />
+      <stop offset="35%" stop-color="#faecd0" />
+      <stop offset="70%" stop-color="#c59837" />
+      <stop offset="100%" stop-color="#faecd0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Circle -->
+  <circle cx="64" cy="64" r="62" fill="url(#bgGrad)" />
+
+  <!-- Double Gold Ring Border -->
+  <circle cx="64" cy="64" r="60.5" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" />
+  <circle cx="64" cy="64" r="56.5" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.85" />
+
+  <!-- Inner Monogram Ring -->
+  <circle cx="64" cy="66" r="32" fill="none" stroke="url(#ringGrad)" stroke-width="1.8" opacity="0.75" />
+
+  <!-- Royal 5-Point Crown at Top -->
+  <g transform="translate(64, 25) scale(0.68)">
+    <path d="M -26 0 L -18 -16 L -7 -5 L 0 -20 L 7 -5 L 18 -16 L 26 0 C 15 4 -15 4 -26 0 Z" fill="url(#goldGrad)" />
+    <!-- Crown Jewels -->
+    <circle cx="-18" cy="-17" r="2" fill="#fff5dc" />
+    <circle cx="-7" cy="-6" r="1.6" fill="#fff5dc" />
+    <circle cx="0" cy="-21.5" r="2.4" fill="#fff5dc" />
+    <circle cx="7" cy="-6" r="1.6" fill="#fff5dc" />
+    <circle cx="18" cy="-17" r="2" fill="#fff5dc" />
+    <path d="M -24 1.5 C -12 4.5 12 4.5 24 1.5" stroke="url(#ringGrad)" stroke-width="1.2" fill="none" />
+  </g>
+
+  <!-- Side Flourish Wings -->
+  <path d="M 44 66 C 36 66 28 58 22 63 C 17 67 19 76 28 76 C 36 76 43 70 48 71" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M 84 66 C 92 66 100 58 106 63 C 111 67 109 76 100 76 C 92 76 85 70 80 71" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linecap="round" />
+
+  <!-- Monogram J (Royal Serif Font) -->
+  <text x="64" y="80" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="42" font-weight="900" fill="url(#goldGrad)" text-anchor="middle">J</text>
+
+  <!-- Bottom Accent Knot / Diamond -->
+  <g transform="translate(64, 103)">
+    <line x1="-22" y1="0" x2="-8" y2="0" stroke="url(#goldGrad)" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="2.5" fill="url(#goldGrad)" />
+    <circle cx="-5" cy="0" r="1.5" fill="url(#goldGrad)" />
+    <circle cx="5" cy="0" r="1.5" fill="url(#goldGrad)" />
+    <line x1="8" y1="0" x2="22" y2="0" stroke="url(#goldGrad)" stroke-width="1.2" />
+  </g>
+</svg>

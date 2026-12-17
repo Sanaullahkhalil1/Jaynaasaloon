@@ -1,0 +1,36 @@
+/*
+Theme Name: Jaynaan Beauty Saloon
+RTL Stylesheet for Right-to-Left languages (Urdu, Arabic)
+*/
+
+body {
+  direction: rtl;
+  unicode-bidi: embed;
+}
+
+.text-left {
+  text-align: right !important;
+}
+
+.text-right {
+  text-align: left !important;
+}
+
+.ml-auto {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+.mr-auto {
+  margin-right: 0 !important;
+  margin-left: auto !important;
+}
+
+@keyframes marquee-left-to-right {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(50%); }
+}
+
+.animate-marquee-left {
+  animation: marquee-left-to-right 35s linear infinite;
+}

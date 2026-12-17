@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jaynaan Beauty Saloon | Luxury Beauty, Makeup & Hair Studio Peshawar</title>
+    <meta name="description" content="Jaynaan Beauty Saloon & Makeup Studio in University Town, Peshawar. Luxury Pakistani bridal makeup, hair treatments, facials, waxing, and exclusive beauty packages." />
+    <meta name="keywords" content="Beauty Saloon in Peshawar, Beauty Parlor in University Town Peshawar, Bridal Makeup Peshawar, Hair Saloon Peshawar, Facial Services Peshawar, Waxing Services Peshawar, Makeup Studio Peshawar, Jaynaan Beauty Saloon" />
+    <meta property="og:title" content="Jaynaan Beauty Saloon | Luxury Beauty, Makeup & Hair Studio Peshawar" />
+    <meta property="og:description" content="Experience high-end bridal makeup, hair transformations, rejuvenating facials, and luxury pampering at Jaynaan Beauty Saloon, University Town, Peshawar." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_PK" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d0d0f" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('jaynaan_theme');
+          if (saved === 'day' || saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#faf6ee');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Site Icon / Favicon for Browser Tabs & Mobile Home Screens -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Google Fonts: Playfair Display, Cormorant Garamond, Montserrat, DM Sans, Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+
+    <!-- LocalBusiness Schema for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Jaynaan Beauty Saloon & Makeup Studio",
+      "email": "info@jaynaanbeautysaloon.com",
+      "telephone": "+923092187036",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Iqra Chowk, Near Men’s Duplex, Chinar Road, University Rd, University Town",
+        "addressLocality": "Peshawar",
+        "postalCode": "25120",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.004,
+        "longitude": 71.492
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "11:00",
+          "closes": "20:00"
+        }
+      ],
+      "priceRange": "Rs. 100 - Rs. 25,000"
+    }
+    </script>
+  </head>
+  <body class="bg-[#faf6ee] dark:bg-[#0b0c10] text-[#241b12] dark:text-[#f5f3ef] antialiased selection:bg-[#c5a059] selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

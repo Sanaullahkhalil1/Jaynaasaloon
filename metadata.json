@@ -1,0 +1,6 @@
+{
+  "name": "Jaynaan Beauty Saloon",
+  "description": "Premium luxury Pakistani beauty salon and makeup studio in University Town, Peshawar. Specializing in bridal artistry, hair transformations, rejuvenating facials, skin care, waxing, and exclusive packages.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Jaynaan Beauty Saloon",
+  "short_name": "Jaynaan",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#0d0d0f",
+  "background_color": "#09090c",
+  "display": "standalone"
+}

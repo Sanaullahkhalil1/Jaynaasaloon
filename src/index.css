@@ -1,0 +1,171 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Montserrat', 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-script: 'Great Vibes', cursive;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf6ee;
+    color: #241b12;
+    overflow-x: hidden;
+  }
+
+  html.dark body {
+    background-color: #0b0c10;
+    color: #f5f3ef;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-cormorant {
+    font-family: var(--font-cormorant);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f2eadc;
+  }
+  html.dark ::-webkit-scrollbar-track {
+    background: #0b0c10;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c7b187;
+    border-radius: 3px;
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: #2a251b;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #b58628;
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: #c5a059;
+  }
+}
+
+/* Smooth cross-fade when switching between Day and Night modes (no black flash) */
+html.theme-switching,
+html.theme-switching body,
+html.theme-switching header,
+html.theme-switching footer,
+html.theme-switching section,
+html.theme-switching div,
+html.theme-switching nav,
+html.theme-switching main,
+html.theme-switching button,
+html.theme-switching a,
+html.theme-switching span,
+html.theme-switching p,
+html.theme-switching h1,
+html.theme-switching h2,
+html.theme-switching h3,
+html.theme-switching h4,
+html.theme-switching h5,
+html.theme-switching input,
+html.theme-switching select,
+html.theme-switching textarea,
+html.theme-switching label {
+  transition-property: background-color, color, border-color, box-shadow, fill, stroke !important;
+  transition-duration: 360ms !important;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+/* Adaptive Gold Shimmer & Luxury Utilities */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #8a5e11 0%, #b37f1f 50%, #6b4509 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html.dark .gold-gradient-text {
+  background: linear-gradient(135deg, #f3e7c4 0%, #dfba73 50%, #b88628 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #d4af37 0%, #c5a059 50%, #9e7d3b 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px rgba(181, 134, 40, 0.14);
+}
+
+html.dark .gold-border-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.12);
+}
+
+.gold-card-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gold-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(184, 134, 40, 0.55);
+  box-shadow: 0 12px 30px -10px rgba(160, 118, 36, 0.18);
+}
+
+html.dark .gold-card-hover:hover {
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 12px 30px -10px rgba(197, 160, 89, 0.15);
+}
+
+/* Continuous smooth Right to Left Marquee Animation */
+@keyframes marquee-right-to-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-right-to-left 35s linear infinite;
+}
+
+.animate-marquee-left:hover {
+  animation-play-state: paused;
+}
+
+/* Face-optimized object positions for salon portrait cards */
+.object-face-top {
+  object-position: 50% 12% !important;
+}
+
+.object-face-center {
+  object-position: 50% 25% !important;
+}
+
+.object-face-full {
+  object-position: 50% 35% !important;
+}
+
+

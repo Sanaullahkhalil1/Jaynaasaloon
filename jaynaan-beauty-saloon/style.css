@@ -1,0 +1,263 @@
+/*
+Theme Name: Jaynaan Beauty Saloon
+Theme URI: https://maps.app.goo.gl/7afhFUFCos6dQBEj8
+Author: Jaynaan Beauty Saloon
+Author URI: https://maps.app.goo.gl/7afhFUFCos6dQBEj8
+Description: Premium luxury beauty salon, makeup studio, and hair couture WordPress theme for Jaynaan Beauty Saloon, University Town, Peshawar. Built for high performance, mobile responsiveness, and SEO.
+Version: 1.0.0
+Requires at least: 5.8
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jaynaan-beauty-saloon
+Tags: beauty, salon, makeup, bridal, hair, spa, luxury, dark-theme, custom-colors, custom-logo, custom-menu, featured-images, responsive-layout, theme-options
+*/
+
+/* ==========================================================================
+   CSS Variables & Typography
+   ========================================================================== */
+:root {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-script: 'Great Vibes', cursive;
+  
+  --color-bg-dark: #09090c;
+  --color-bg-card: #111116;
+  --color-bg-surface: #181820;
+  --color-border: #262423;
+  --color-border-subtle: #1f1d19;
+  
+  --color-gold-light: #f5ecd2;
+  --color-gold-mid: #d4af37;
+  --color-gold-dark: #aa8228;
+  --color-gold-deep: #7a5a14;
+  
+  --color-text-main: #ece6dc;
+  --color-text-muted: #a69f94;
+  --color-text-dark: #09090c;
+  
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   Global Reset & Defaults
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main#primary {
+  flex: 1 0 auto;
+}
+
+img, picture, svg, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+/* Typography Utility Classes */
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.25;
+}
+
+.font-cormorant {
+  font-family: var(--font-cormorant);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+/* Gold Gradient Utilities */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f5ecd2 0%, #d4af37 50%, #aa8228 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #d4af37 0%, #c5a059 50%, #9e7d3b 100%);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #d4af37 0%, #aa8228 100%);
+  color: #09090c;
+  font-weight: 700;
+  border: none;
+  border-radius: 9999px;
+  padding: 12px 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.25);
+  transition: var(--transition-smooth);
+}
+
+.gold-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+  filter: brightness(1.08);
+}
+
+.gold-outline-btn {
+  background: transparent;
+  color: #f5ecd2;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  border-radius: 9999px;
+  padding: 12px 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.gold-outline-btn:hover {
+  background: rgba(212, 175, 55, 0.1);
+  border-color: #d4af37;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.12);
+}
+
+.gold-card-hover {
+  transition: var(--transition-smooth);
+}
+
+.gold-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 12px 30px -10px rgba(197, 160, 89, 0.15);
+}
+
+/* Marquee Animation */
+@keyframes marquee-right-to-left {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-right-to-left 35s linear infinite;
+}
+
+.animate-marquee-left:hover {
+  animation-play-state: paused;
+}
+
+/* Face Optimized Object Positions */
+.object-face-top {
+  object-position: 50% 12% !important;
+}
+
+.object-face-center {
+  object-position: 50% 25% !important;
+}
+
+.object-face-full {
+  object-position: 50% 35% !important;
+}
+
+/* Layout Containers & Grid */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.section-py {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+@media (max-width: 768px) {
+  .section-py {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+
+/* WordPress Core Alignment & Content Elements */
+.alignwide {
+  max-width: 1360px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.alignfull {
+  max-width: 100vw;
+  width: 100%;
+}
+
+.screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute !important;
+  width: 1px;
+  word-wrap: normal !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090c;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a251b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a059;
+}
