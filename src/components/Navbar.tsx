@@ -189,7 +189,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={toggleTheme}
               aria-label={isDark ? 'Switch to Day Mode' : 'Switch to Night Mode'}
               title={isDark ? 'Switch to Day Mode' : 'Switch to Night Mode'}
-              className="w-10 h-10 rounded-full bg-white dark:bg-[#161620] border border-[#d4af37]/60 dark:border-[#d4af37]/50 text-[#8f6314] dark:text-[#dfba73] hover:bg-[#fbf3e0] dark:hover:bg-[#211d15] hover:border-[#b58628] dark:hover:border-[#f3e7c4] shadow-sm dark:shadow-[0_2px_12px_rgba(212,175,55,0.2)] flex items-center justify-center transition-all duration-300 active:scale-95 cursor-pointer shrink-0"
+              className="hidden w-10 h-10 rounded-full bg-white dark:bg-[#161620] border border-[#d4af37]/60 dark:border-[#d4af37]/50 text-[#8f6314] dark:text-[#dfba73] hover:bg-[#fbf3e0] dark:hover:bg-[#211d15] hover:border-[#b58628] dark:hover:border-[#f3e7c4] shadow-sm dark:shadow-[0_2px_12px_rgba(212,175,55,0.2)] items-center justify-center transition-all duration-300 active:scale-95 cursor-pointer shrink-0"
             >
               {isDark ? (
                 <Sun className="w-4 h-4 text-[#f3d485]" />

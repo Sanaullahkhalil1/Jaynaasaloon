@@ -22,10 +22,7 @@ const ThemeContext = createContext<ThemeContextValue>({
 
 function getInitialTheme(): ThemeMode {
   try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY);
-    if (saved === 'day' || saved === 'light') {
-      return 'day';
-    }
+    localStorage.setItem(THEME_STORAGE_KEY, 'dark');
   } catch {
     // ignore storage access issues
   }
@@ -60,27 +57,24 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     applyThemeToDocument(theme, false);
   }, [theme]);
 
-  const setTheme = useCallback((mode: ThemeMode) => {
-    applyThemeToDocument(mode, true);
-    setThemeState(mode);
+  const setTheme = useCallback((_mode: ThemeMode) => {
+    applyThemeToDocument('dark', false);
+    setThemeState('dark');
     try {
-      localStorage.setItem(THEME_STORAGE_KEY, mode);
+      localStorage.setItem(THEME_STORAGE_KEY, 'dark');
     } catch {
       // ignore storage errors
     }
   }, []);
 
   const toggleTheme = useCallback(() => {
-    setThemeState((prev) => {
-      const next: ThemeMode = prev === 'dark' ? 'day' : 'dark';
-      applyThemeToDocument(next, true);
-      try {
-        localStorage.setItem(THEME_STORAGE_KEY, next);
-      } catch {
-        // ignore storage errors
-      }
-      return next;
-    });
+    applyThemeToDocument('dark', false);
+    setThemeState('dark');
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, 'dark');
+    } catch {
+      // ignore storage errors
+    }
   }, []);
 
   return (
