@@ -224,14 +224,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span>Book</span>
             </button>
 
-            {/* Always-Visible Day/Night Toggle on Mobile & Tablet */}
+            {/* Day/Night Toggle on Mobile & Tablet (hidden) */}
             <button
               id="theme-toggle-mobile"
               type="button"
               onClick={toggleTheme}
               aria-label={isDark ? 'Switch to Day Mode' : 'Switch to Night Mode'}
               title={isDark ? 'Switch to Day Mode' : 'Switch to Night Mode'}
-              className="w-10 h-10 rounded-xl bg-white dark:bg-[#161622] border border-[#c89d3c] dark:border-[#d4af37]/60 text-[#8f6314] dark:text-[#dfba73] hover:bg-[#fbf3e0] dark:hover:bg-[#222230] transition-all duration-300 flex items-center justify-center shadow-sm dark:shadow-[0_0_12px_rgba(212,175,55,0.18)] active:scale-95 cursor-pointer shrink-0"
+              className="hidden w-10 h-10 rounded-xl bg-white dark:bg-[#161622] border border-[#c89d3c] dark:border-[#d4af37]/60 text-[#8f6314] dark:text-[#dfba73] hover:bg-[#fbf3e0] dark:hover:bg-[#222230] transition-all duration-300 items-center justify-center shadow-sm dark:shadow-[0_0_12px_rgba(212,175,55,0.18)] active:scale-95 cursor-pointer shrink-0"
             >
               {isDark ? (
                 <Sun className="w-4 h-4 text-[#f3d485]" />
